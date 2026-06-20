@@ -58,7 +58,7 @@ function Landing() {
           to="/login"
           className="rounded-full px-5 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-100"
         >
-          Entrar
+          Login
         </Link>
       </header>
 
