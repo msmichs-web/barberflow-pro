@@ -1,0 +1,1 @@
+REVOKE EXECUTE ON FUNCTION public.cash_flow_delete_cleanup() FROM anon, public;
